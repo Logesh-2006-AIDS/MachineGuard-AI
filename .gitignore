@@ -11,3 +11,9 @@ artifacts/
 mlruns/
 mlartifacts/
 *.db
+# MLflow generated files
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal

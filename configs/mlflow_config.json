@@ -1,0 +1,6 @@
+{
+    "tracking_uri": "http://127.0.0.1:5000",
+    "experiment_name": "MachineGuard-AI",
+    "project_name": "MachineGuard AI",
+    "model_registry_name": "MachineGuard-Failure-Model"
+}
