@@ -1,0 +1,6 @@
+{
+    "model_name": "Random Forest",
+    "threshold": 0.44,
+    "selection_metric": "validation_f1",
+    "validation_f1": 0.6730769230769231
+}
