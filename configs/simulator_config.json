@@ -1,0 +1,8 @@
+{
+    "api_url": "http://127.0.0.1:8000",
+    "machine_count": 6,
+    "interval_seconds": 3,
+    "abnormal_condition_rate": 0.15,
+    "request_timeout_seconds": 10,
+    "random_seed": 42
+}
